@@ -5,8 +5,8 @@
 RPG de combate por turnos em pixel art, feito na **Godot 4**. A Terra é levada pelo Buraco Negro, e a Lua precisa
 atravessar o Sistema Solar recrutando cada astro para trazê-la de volta.
 
-**[▶ Jogar no navegador](https://joaomidowz.github.io/heliotas/jogar/)** ·
-**[Site do jogo](https://joaomidowz.github.io/heliotas/)**
+**[▶ Jogar no navegador](https://heliotas.vercel.app/jogar/)** ·
+**[Site do jogo](https://heliotas.vercel.app/)**
 
 ## O jogo
 - 13 Guardiões jogáveis, do Sol a Éris, cada um com três habilidades (Ataque, Apoio e Ultimate) e uma passiva
