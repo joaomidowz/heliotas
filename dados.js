@@ -1195,7 +1195,7 @@ window.HELIOTAS = {
     "Abaixo de 32% da Vida, 45% de chance de usar **Defesa** (Escudo de 12% da Vida máxima por 2 turnos); nunca duas vezes seguidas.",
     "A partir do 2º turno, 25% de chance de anunciar **Onda de Maré**, golpe em área (110% do Ataque em todos os Guardiões, sem crítico); bate no turno seguinte. Só um inimigo por vez prepara golpe em área.",
     "**Enquanto uma Âncora Gravitacional do começo da batalha estiver viva, o Buraco Negro não perde Vida nem recebe efeitos negativos.** É o objetivo da batalha final: derrubar as 4 Âncoras primeiro.",
-    "O Horizonte de Eventos do Buraco Negro cura 10% da Vida máxima de cada Âncora Gravitacional viva a cada 5 rodadas; sem nenhuma viva, recria uma, que só tira 30% do dano direto do chefe.",
+    "O Horizonte de Eventos do Buraco Negro cura 10% da Vida máxima de cada Âncora Gravitacional viva a cada 8 rodadas; sem nenhuma viva, recria uma, que só tira 30% do dano direto do chefe.",
     "Resiste à eliminação instantânea da Erupção Solar."
    ]
   },
@@ -1621,8 +1621,8 @@ window.HELIOTAS = {
     "Abaixo de 32% da Vida, 45% de chance de usar **Defesa** (Escudo de 12% da Vida máxima por 2 turnos); nunca duas vezes seguidas.",
     "**Singularidade** a cada 5 turnos dele (5, 10, 15...), anunciada no turno anterior sem gastar a ação: 120% do Ataque num Guardião, sem crítico. Se ele cair, 15% da Vida que perdeu atinge cada outro Guardião. Com o Manto de Caronte segurando o golpe, não há explosão. Júpiter pode desviar (se a Provocação pegar).",
     "Não tem ciclo de golpe carregado nem fica mais forte com pouca vida.",
-    "**Horizonte de Eventos:** a cada 5 rodadas, no fim da rodada, cura 10% da Vida máxima de cada Âncora Gravitacional viva; sem nenhuma viva, recria uma, com os mesmos números da fase.",
-    "**Colapso gravitacional:** A cada Horizonte de Eventos (fim de toda 5ª rodada), ganha +10% de dano (efeito permanente que multiplica o dano bruto, como a Fúria estelar), acumulando até +60% (no 6º Horizonte, rodada 30). Quanto mais a luta demora, mais forte ele fica.",
+    "**Horizonte de Eventos:** a cada 8 rodadas, no fim da rodada, cura 10% da Vida máxima de cada Âncora Gravitacional viva; sem nenhuma viva, recria uma, com os mesmos números da fase.",
+    "**Colapso gravitacional:** A cada Horizonte de Eventos (fim de toda 8ª rodada), ganha +10% de dano (efeito permanente que multiplica o dano bruto, como a Fúria estelar), acumulando até +60% (no 6º Horizonte, rodada 48). Quanto mais a luta demora, mais forte ele fica.",
     "**Distorção do Espaço-Tempo:** enquanto uma Âncora Gravitacional do começo da batalha estiver viva, não perde Vida nem recebe efeitos negativos. Uma Âncora Gravitacional recriada só tira 30% do dano direto e deixa passar efeitos negativos.",
     "**Resistência a controle:** 50% de chance de ignorar Congelamento (ex.: Golpe de Tritão, Maré de Gelo) e Provocação (ex.: Desvio Meteórico, Duelo, Olho da Tempestade); quando o controle pega, dura no máximo 1 turno.",
     "Resiste à eliminação instantânea da Erupção Solar.",
