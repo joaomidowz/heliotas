@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heliotas - Game</title>
+<meta name="description" content="HELIOTAS: Os Guardiões do Sistema Solar. RPG de combate por turnos em pixel art. Viaje do Sol até a borda do sistema e jogue direto no navegador.">
+<meta name="theme-color" content="#070C22">
+<link rel="icon" href="img/icone.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HELIOTAS: Os Guardiões do Sistema Solar">
+<meta property="og:description" content="RPG de combate por turnos em pixel art. Viaje do Sol até a borda do sistema e jogue direto no navegador.">
+<meta property="og:url" content="https://joaomidowz.github.io/heliotas/">
+<meta property="og:image" content="https://joaomidowz.github.io/heliotas/img/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script src="dados.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<canvas id="ceu" aria-hidden="true"></canvas>
+
+<header id="topo">
+  <a class="marca" href="#inicio" aria-label="HELIOTAS, voltar ao início">HELIOTAS</a>
+  <a class="botao primario" href="jogar/">▶ Jogar</a>
+</header>
+
+<aside id="painel" aria-label="Distância do Sol e da Terra">
+  <div class="bloco sol">
+    <p class="eyebrow">DO SOL</p>
+    <p id="distancia" class="num">0 UA</p>
+    <p id="km" class="lbl">no centro do sistema</p>
+    <p id="luz" class="lbl"></p>
+  </div>
+  <div class="bloco terra">
+    <p class="eyebrow">DA TERRA</p>
+    <p id="d-terra" class="num">1,00 UA</p>
+    <p id="km-terra" class="lbl"></p>
+    <p id="luz-terra" class="lbl"></p>
+  </div>
+  <ol id="orbita"></ol>
+</aside>
+
+<main>
+  <section id="inicio" class="capa">
+    <img class="bg px" src="img/fundos/sistema_solar.webp" alt="">
+    <div class="shade"></div>
+    <div class="capa-texto">
+      <p class="eyebrow rise">JOGO AUTORAL · GODOT 4</p>
+      <h1 class="rise" style="--i:1">HELIOTAS</h1>
+      <p class="cover-sub rise" style="--i:2">Os Guardiões do Sistema Solar</p>
+      <p class="lead rise" style="--i:3">RPG de combate por turnos em pixel art. Viaje do Sol até a borda do sistema, recrute os Guardiões e traga a Terra de volta.</p>
+      <div class="acoes rise" style="--i:4">
+        <a class="botao primario grande" href="jogar/">▶ Jogar no navegador</a>
+        <a class="botao" href="#ideia">Começar a viagem ↓</a>
+      </div>
+      <p class="nota rise" style="--i:5">O jogo carrega cerca de 70 MB na primeira vez. Funciona no computador e no celular (deitado).</p>
+    </div>
+    <img class="px pop capa-vilao" style="--i:3" src="img/inimigos/buraco_negro.webp" alt="Buraco Negro, esfera escura com olhos violeta e disco de acreção">
+    <img class="px pop capa-terra" style="--i:5" src="img/guardioes/terra.webp" alt="Terra, com a Clava Vital">
+    <img class="px pop capa-lua" style="--i:6" src="img/guardioes/lua.webp" alt="Lua, com o cajado de selenita">
+  </section>
+
+  <section id="ideia" class="faixa">
+    <img class="bg px" src="img/fundos/via_lactea.webp" alt="" loading="lazy">
+    <div class="shade-even"></div>
+    <div class="miolo">
+      <div class="head">
+        <p class="eyebrow rise">A IDEIA DO JOGO</p>
+        <h2 class="rise" style="--i:1">O Sistema Solar como uma equipe</h2>
+      </div>
+      <div class="ideia-grade">
+        <div class="stack">
+          <p class="body rise" style="--i:2">Você começa lutando ao lado da Terra. Pouco depois, o Buraco Negro a leva, e a Lua precisa atravessar o Sistema Solar recrutando cada astro para trazê-la de volta.</p>
+          <div class="ico-row rise" style="--i:3"><img class="px" src="img/icones/moon_phases/lua_cheia.png" alt=""><div><p class="prob-t">Ciência de verdade</p><p class="sub24">Cada Guardião tem poderes inspirados no que o astro é de verdade, e o Arquivo Celeste guarda fatos reais com a NASA como referência.</p></div></div>
+          <div class="ico-row rise" style="--i:4"><img class="px" src="img/icones/glossario/habilidade.png" alt=""><div><p class="prob-t">Estratégia fácil de ler</p><p class="sub24">Combate por turnos com glossário clicável e um treino para cada Guardião.</p></div></div>
+          <div class="ico-row rise" style="--i:5"><img class="px" src="img/icones/glossario/aliado.png" alt=""><div><p class="prob-t">Uma família escolhida</p><p class="sub24">Planetas orgulhosos, teimosos e diferentes que decidem lutar juntos.</p></div></div>
+        </div>
+        <div class="stats rise" style="--i:4" id="numeros"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ua" class="faixa">
+    <div class="miolo">
+      <div class="head">
+        <p class="eyebrow rise">ANTES DE PARTIR</p>
+        <h2 class="rise" style="--i:1">Como medir o Sistema Solar</h2>
+      </div>
+      <div class="grid3">
+        <div class="panel gold rise" style="--i:2">
+          <p class="label">UA · UNIDADE ASTRONÔMICA</p>
+          <p class="num">1 UA ≈ 149,6 mi km</p>
+          <p class="sub24">É a distância média entre a Terra e o Sol, a régua dos astrônomos para o Sistema Solar. Júpiter fica a 5,2 UA do Sol; Netuno, a 30 UA.</p>
+        </div>
+        <div class="panel rise" style="--i:3">
+          <p class="label">DISTÂNCIA EM TEMPO DE LUZ</p>
+          <p class="num">8 min 19 s</p>
+          <p class="sub24">A luz anda quase 300 mil km por segundo e ainda assim leva esse tempo do Sol até a Terra: a Terra fica a 8,3 minutos-luz do Sol. Netuno fica a mais de 4 horas-luz.</p>
+        </div>
+        <div class="panel rise" style="--i:4">
+          <p class="label">DISTÂNCIA DA TERRA</p>
+          <p class="num">muda sempre</p>
+          <p class="sub24">Cada planeta gira na sua órbita, então a distância até a Terra muda ao longo do ano. Aqui medimos com os astros alinhados do mesmo lado do Sol, cada um na distância média da sua órbita.</p>
+        </div>
+      </div>
+      <div class="regua-caixa rise" style="--i:5">
+        <p class="label">A RÉGUA DO SISTEMA · ESCALA LOGARÍTMICA (CADA MARCA VALE 10 VEZES A ANTERIOR)</p>
+        <div id="regua" class="regua"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="partida" class="trajeto">
+    <p class="eyebrow rise">PONTO DE PARTIDA</p>
+    <h2 class="rise" style="--i:1">A viagem começa no Sol</h2>
+    <p class="body rise" style="--i:2">Desça a página para atravessar o sistema na ordem real dos astros. O painel ao lado mostra a distância do Sol e da Terra, em UA, em km e em tempo de luz.</p>
+    <p class="seta pop" style="--i:3" aria-hidden="true">↓</p>
+  </section>
+
+  <div id="viagem"></div>
+
+  <section id="aviso" class="trajeto aviso">
+    <p class="alerta rise">⚠ ZONA DE SPOILERS</p>
+    <h2 class="rise" style="--i:1">Daqui em diante, o fim da jornada</h2>
+    <p class="body rise" style="--i:2">O último ato, o chefe final e o arquivo completo de todos os Guardiões, habilidades, inimigos e chefes. Se quiser descobrir jogando, pule para a equipe.</p>
+    <div class="acoes rise" style="--i:3">
+      <button id="ver-spoilers" class="botao primario grande" type="button">Mostrar spoilers</button>
+      <a class="botao" href="#equipe">Pular para a equipe ↓</a>
+    </div>
+  </section>
+
+  <div id="spoilers" hidden></div>
+
+  <section id="arquivo" class="faixa arquivo">
+    <div class="miolo">
+      <div class="head">
+        <p class="eyebrow rise">ARQUIVO COMPLETO</p>
+        <h2 class="rise" style="--i:1">Guardiões e habilidades</h2>
+        <p class="body rise" style="--i:2">Escolha um Guardião para ver a passiva e as três habilidades, com os números do jogo.</p>
+      </div>
+      <div id="escolha-guardiao" class="escolha rise" style="--i:3"></div>
+      <div id="ficha-guardiao" class="g-wrap panel"></div>
+      <div class="head">
+        <h2 class="rise">Chefes</h2>
+        <p class="body rise" style="--i:1">Oito chefes, cada um mais difícil que o anterior, até o Buraco Negro.</p>
+      </div>
+      <div id="lista-chefes" class="boss-grid"></div>
+      <div class="head">
+        <h2 class="rise">Inimigos</h2>
+        <p class="body rise" style="--i:1">Comuns, grandes e elites que aparecem pelo caminho.</p>
+      </div>
+      <div id="lista-inimigos" class="en-grid"></div>
+    </div>
+  </section>
+
+  <section id="equipe" class="faixa">
+    <img class="bg px" src="img/fundos/espaco_distante.webp" alt="" loading="lazy">
+    <div class="shade-even"></div>
+    <div class="miolo">
+      <div class="head">
+        <p class="eyebrow rise">A EQUIPE</p>
+        <h2 class="rise" style="--i:1">Quem fez o HELIOTAS</h2>
+      </div>
+      <div class="grid4">
+        <div class="panel rise" style="--i:2"><p class="prob-t">Lucas Eduardo Santos Ferreira</p><p class="sub24">Roteiro e história · Game design e balanceamento · Testes · Voz de Plutão</p></div>
+        <div class="panel rise" style="--i:3"><p class="prob-t">João Gabriel Custodio Midowz</p><p class="sub24">Personagens e sprites · Desenvolvimento final · Sonoplastia · Testes</p></div>
+        <div class="panel rise" style="--i:4"><p class="prob-t">Emanuel Henrique</p><p class="sub24">Base do desenvolvimento · Voz de Ceres</p></div>
+        <div class="panel rise" style="--i:5"><p class="prob-t">Letícia Dherer</p><p class="sub24">Desenvolvimento · Testes · Voz de Mercúrio</p></div>
+      </div>
+      <div class="grid2">
+        <div class="panel rise">
+          <p class="label">VOZES</p>
+          <p class="sub24">Terra · Letícia Lusa — Lua · Surelly Dias — Sol · Leonardo Pires — Mercúrio · Letícia Dherer — Vênus · Talita Ferraz — Marte · Luiz Weber — Ceres · Emanuel Henrique — Júpiter · Guilherme Araujo Pereira — Saturno · Gabriel Borri — Urano · João Gabriel — Netuno · Paulo Cesar Teixeira — Plutão · Lucas Eduardo Santos Ferreira — Éris · Isadora Amadori — Buraco Negro · Gabriel Trindade e coro de todas as vozes</p>
+        </div>
+        <div class="panel rise" style="--i:1">
+          <p class="label">CRÉDITOS</p>
+          <p class="sub24">Motor: Godot Engine (MIT). Fontes: Pixelify Sans e Press Start 2P (SIL OFL). Efeitos visuais: pixelfx, de Patch (MIT). Músicas de Kevin MacLeod (incompetech.com, CC BY 4.0), Wee Free Music, Broken Elegance, Arthur Vyncke, Alex Productions, Makai Symphony, Infraction, Panda Beats, Carameii e Photon Arts, Tabletop RPG Music, MidniteTunes e Coldfire Ambient. Sons reais do espaço: NASA. Efeitos: Kenney (CC0) e canais do YouTube creditados no jogo. Ciência: NASA Solar System. Desenvolvimento assistido por IA (Claude, Anthropic).</p>
+        </div>
+      </div>
+      <div class="acoes rise">
+        <a class="botao primario grande" href="jogar/">▶ Jogar no navegador</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="rodape">
+  <p class="label">UMA CRIAÇÃO DE</p>
+  <p class="body">Lucas Eduardo Santos Ferreira · João Gabriel Custodio Midowz · Emanuel Henrique · Letícia Dherer</p>
+  <p class="sub24">Feito com Godot Engine · © 2026 Equipe HELIOTAS</p>
+</footer>
+
+<div id="barra" aria-hidden="true"></div>
+</body>
+</html>
