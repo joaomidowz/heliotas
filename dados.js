@@ -644,10 +644,14 @@ window.HELIOTAS = {
    "papel": "Veloz",
    "curiosidade": "Corpo rico em gelo e poeira que pode desenvolver coma e caudas ao se aproximar do Sol.",
    "atributos": {
-    "vida": 160,
-    "ataque": 51,
+    "vida": 230,
+    "ataque": 58,
     "armadura": 18,
     "velocidade": 78
+   },
+   "faixa": {
+    "vida": "147–230",
+    "ataque": "33–58"
    },
    "golpe": {
     "nome": "Rastro de Gelo",
@@ -685,10 +689,14 @@ window.HELIOTAS = {
    "papel": "Rápido",
    "curiosidade": "Variante fictícia; o objeto no espaço é um meteoroide, e um fragmento que chega ao solo é um meteorito.",
    "atributos": {
-    "vida": 155,
+    "vida": 205,
     "ataque": 49,
     "armadura": 18,
     "velocidade": 70
+   },
+   "faixa": {
+    "vida": "116–205",
+    "ataque": "27–49"
    },
    "golpe": {
     "nome": "Impacto Meteórico",
@@ -719,10 +727,14 @@ window.HELIOTAS = {
    "papel": "Ataque duplo",
    "curiosidade": "Pedrinhas espaciais, do tamanho de um grão de areia até uma bolinha de gude. Viajam tão rápido que até um grão faz estrago.",
    "atributos": {
-    "vida": 130,
-    "ataque": 46,
+    "vida": 127,
+    "ataque": 40,
     "armadura": 14,
     "velocidade": 84
+   },
+   "faixa": {
+    "vida": "97–127",
+    "ataque": "25–40"
    },
    "golpe": {
     "nome": "Impacto Binário",
@@ -751,10 +763,14 @@ window.HELIOTAS = {
    "papel": "Queimadura",
    "curiosidade": "Plasma é gás tão quente que conduz eletricidade, o \"quarto estado da matéria\". O Sol é feito de plasma.",
    "atributos": {
-    "vida": 150,
-    "ataque": 55,
+    "vida": 181,
+    "ataque": 52,
     "armadura": 14,
     "velocidade": 72
+   },
+   "faixa": {
+    "vida": "129–181",
+    "ataque": "39–52"
    },
    "golpe": {
     "nome": "Descarga de Plasma",
@@ -782,10 +798,14 @@ window.HELIOTAS = {
    "papel": "Incendiário",
    "curiosidade": "Variante fictícia inspirada na luz produzida durante a entrada atmosférica.",
    "atributos": {
-    "vida": 170,
-    "ataque": 56,
+    "vida": 244,
+    "ataque": 65,
     "armadura": 16,
     "velocidade": 60
+   },
+   "faixa": {
+    "vida": "147–244",
+    "ataque": "40–65"
    },
    "golpe": {
     "nome": "Impacto Ígneo",
@@ -816,10 +836,14 @@ window.HELIOTAS = {
    "papel": "Cortante",
    "curiosidade": "Variante fictícia; meteoro é o fenômeno luminoso de entrada de um corpo na atmosfera.",
    "atributos": {
-    "vida": 180,
-    "ataque": 52,
+    "vida": 279,
+    "ataque": 60,
     "armadura": 26,
     "velocidade": 64
+   },
+   "faixa": {
+    "vida": "186–279",
+    "ataque": "48–60"
    },
    "golpe": {
     "nome": "Estilhaço Mineral",
@@ -848,10 +872,14 @@ window.HELIOTAS = {
    "papel": "Sinal de Amplificação",
    "curiosidade": "Sondas são naves sem tripulação. Algumas, como as Voyager, já saíram do Sistema Solar e continuam viajando.",
    "atributos": {
-    "vida": 160,
-    "ataque": 51,
+    "vida": 230,
+    "ataque": 53,
     "armadura": 24,
     "velocidade": 58
+   },
+   "faixa": {
+    "vida": "184–230",
+    "ataque": "50–53"
    },
    "golpe": {
     "nome": "Descarga Telemétrica",
@@ -879,10 +907,14 @@ window.HELIOTAS = {
    "papel": "Gelo",
    "curiosidade": "Longe do Sol, a água vira gelo duro como pedra. Os anéis de Saturno são quase todos pedaços de gelo.",
    "atributos": {
-    "vida": 165,
-    "ataque": 52,
+    "vida": 190,
+    "ataque": 54,
     "armadura": 24,
     "velocidade": 60
+   },
+   "faixa": {
+    "vida": "133–190",
+    "ataque": "51–54"
    },
    "golpe": {
     "nome": "Estilhaço Criogênico",
@@ -910,10 +942,14 @@ window.HELIOTAS = {
    "papel": "Aglutinação Cósmica",
    "curiosidade": "Grãos minúsculos espalhados pelo espaço. Muitas estrelas e planetas nasceram de nuvens de poeira assim.",
    "atributos": {
-    "vida": 140,
-    "ataque": 46,
+    "vida": 169,
+    "ataque": 51,
     "armadura": 12,
     "velocidade": 66
+   },
+   "faixa": {
+    "vida": "105–169",
+    "ataque": "48–51"
    },
    "golpe": {
     "nome": "Nuvem de Dispersão",
@@ -942,10 +978,14 @@ window.HELIOTAS = {
    "papel": "Tanque",
    "curiosidade": "Corpo pequeno, geralmente rochoso ou metálico, que orbita o Sol.",
    "atributos": {
-    "vida": 250,
-    "ataque": 56,
+    "vida": 388,
+    "ataque": 62,
     "armadura": 44,
     "velocidade": 42
+   },
+   "faixa": {
+    "vida": "244–388",
+    "ataque": "46–62"
    },
    "golpe": {
     "nome": "Colisão de Fragmentos",
@@ -979,10 +1019,14 @@ window.HELIOTAS = {
    "papel": "Endurecimento Mineral",
    "curiosidade": "O centro de alguns planetas e asteroides é de ferro e níquel. O asteroide Psique pode ser um núcleo metálico exposto.",
    "atributos": {
-    "vida": 280,
+    "vida": 370,
     "ataque": 48,
     "armadura": 55,
     "velocidade": 30
+   },
+   "faixa": {
+    "vida": "322–370",
+    "ataque": "48"
    },
    "golpe": {
     "nome": "Impacto Siderítico",
@@ -1010,10 +1054,14 @@ window.HELIOTAS = {
    "papel": "Proteção",
    "curiosidade": "Inspirada em detritos espaciais artificiais, como partes de foguetes e satélites desativados.",
    "atributos": {
-    "vida": 270,
-    "ataque": 48,
+    "vida": 419,
+    "ataque": 53,
     "armadura": 48,
     "velocidade": 35
+   },
+   "faixa": {
+    "vida": "311–419",
+    "ataque": "48–53"
    },
    "golpe": {
     "nome": "Impacto de Destroços",
@@ -1043,10 +1091,14 @@ window.HELIOTAS = {
    "papel": "Tanque",
    "curiosidade": "Entidade fictícia inspirada em corpos naturais ou artificiais que orbitam outros corpos.",
    "atributos": {
-    "vida": 245,
-    "ataque": 53,
+    "vida": 296,
+    "ataque": 61,
     "armadura": 42,
     "velocidade": 46
+   },
+   "faixa": {
+    "vida": "268–296",
+    "ataque": "55–61"
    },
    "golpe": {
     "nome": "Interferência Orbital",
@@ -1074,10 +1126,14 @@ window.HELIOTAS = {
    "papel": "Captura Orbital",
    "curiosidade": "Planetas expulsos do próprio sistema, que vagam sozinhos pelo espaço, sem estrela. Pode haver bilhões deles na galáxia.",
    "atributos": {
-    "vida": 300,
-    "ataque": 51,
+    "vida": 362,
+    "ataque": 56,
     "armadura": 46,
     "velocidade": 36
+   },
+   "faixa": {
+    "vida": "276–362",
+    "ataque": "53–56"
    },
    "golpe": {
     "nome": "Colisão Planetária",
@@ -1106,10 +1162,14 @@ window.HELIOTAS = {
    "papel": "Âncora",
    "curiosidade": "Entidade fictícia; gravidade é a atração associada à massa e energia.",
    "atributos": {
-    "vida": 290,
-    "ataque": 41,
+    "vida": 350,
+    "ataque": 48,
     "armadura": 35,
     "velocidade": 35
+   },
+   "faixa": {
+    "vida": "250–350",
+    "ataque": "43–48"
    },
    "golpe": {
     "nome": "Impacto Gravitacional",
@@ -1137,10 +1197,14 @@ window.HELIOTAS = {
    "papel": "Ventania",
    "curiosidade": "Exoplanetas são planetas de outras estrelas. Muitos são gigantes de gás como Júpiter; os mais próximos da estrela são chamados de \"Júpiteres quentes\".",
    "atributos": {
-    "vida": 360,
-    "ataque": 64,
+    "vida": 414,
+    "ataque": 71,
     "armadura": 36,
     "velocidade": 48
+   },
+   "faixa": {
+    "vida": "414",
+    "ataque": "67–71"
    },
    "golpe": {
     "nome": "Ventania",
@@ -1167,10 +1231,14 @@ window.HELIOTAS = {
    "papel": "Magma",
    "curiosidade": "Variante fictícia; mundos rochosos podem apresentar atividade vulcânica.",
    "atributos": {
-    "vida": 330,
-    "ataque": 76,
+    "vida": 398,
+    "ataque": 83,
     "armadura": 38,
     "velocidade": 52
+   },
+   "faixa": {
+    "vida": "323–398",
+    "ataque": "75–83"
    },
    "golpe": {
     "nome": "Erupção Magmática",
@@ -1198,10 +1266,14 @@ window.HELIOTAS = {
    "papel": "Gelo",
    "curiosidade": "Variante fictícia de planeta que orbita uma estrela fora do Sistema Solar; alguns exoplanetas podem ser muito frios.",
    "atributos": {
-    "vida": 340,
-    "ataque": 67,
+    "vida": 450,
+    "ataque": 77,
     "armadura": 45,
     "velocidade": 50
+   },
+   "faixa": {
+    "vida": "332–450",
+    "ataque": "66–77"
    },
    "golpe": {
     "nome": "Impacto Criogênico",
@@ -1232,10 +1304,14 @@ window.HELIOTAS = {
    "papel": "Veneno",
    "curiosidade": "Variante fictícia; atmosferas planetárias podem conter gases nocivos aos seres humanos.",
    "atributos": {
-    "vida": 310,
-    "ataque": 71,
+    "vida": 410,
+    "ataque": 82,
     "armadura": 34,
     "velocidade": 58
+   },
+   "faixa": {
+    "vida": "285–410",
+    "ataque": "71–82"
    },
    "golpe": {
     "nome": "Emanação Tóxica",
@@ -1264,10 +1340,14 @@ window.HELIOTAS = {
    "papel": "Chefe",
    "curiosidade": "Quando uma estrela envelhece, ela incha e vira uma gigante vermelha. Daqui a uns 5 bilhões de anos, o Sol vai virar uma e engolir Mercúrio e Vênus.",
    "atributos": {
-    "vida": 1100,
-    "ataque": 87,
+    "vida": 886,
+    "ataque": 197,
     "armadura": 46,
     "velocidade": 50
+   },
+   "faixa": {
+    "vida": "886",
+    "ataque": "197"
    },
    "golpe": {
     "nome": "Expansão Estelar",
@@ -1295,10 +1375,14 @@ window.HELIOTAS = {
    "papel": "Chefe",
    "curiosidade": "Chefe fictício; órbitas reais resultam da gravidade e do movimento dos corpos.",
    "atributos": {
-    "vida": 1000,
-    "ataque": 86,
+    "vida": 1150,
+    "ataque": 213,
     "armadura": 48,
     "velocidade": 64
+   },
+   "faixa": {
+    "vida": "1150",
+    "ataque": "213"
    },
    "golpe": {
     "nome": "Ruptura Orbital",
@@ -1325,10 +1409,14 @@ window.HELIOTAS = {
    "papel": "Chefe",
    "curiosidade": "O que sobra de uma estrela como o Sol quando ela se apaga: a massa de uma estrela espremida no tamanho da Terra. Uma colher dela pesaria toneladas. Daqui a bilhões de anos, o Sol vira uma.",
    "atributos": {
-    "vida": 950,
-    "ataque": 81,
+    "vida": 929,
+    "ataque": 292,
     "armadura": 72,
     "velocidade": 30
+   },
+   "faixa": {
+    "vida": "929",
+    "ataque": "292"
    },
    "golpe": {
     "nome": "Compressão Estelar",
@@ -1356,10 +1444,14 @@ window.HELIOTAS = {
    "papel": "Chefe",
    "curiosidade": "Chefe fictício; forças de maré reais decorrem de diferenças na atração gravitacional.",
    "atributos": {
-    "vida": 1200,
-    "ataque": 94,
+    "vida": 1380,
+    "ataque": 205,
     "armadura": 50,
     "velocidade": 54
+   },
+   "faixa": {
+    "vida": "1380",
+    "ataque": "205"
    },
    "golpe": {
     "nome": "Corrente Sombria",
@@ -1387,10 +1479,14 @@ window.HELIOTAS = {
    "papel": "Chefe",
    "curiosidade": "Estrela de nêutrons que gira muito rápido e lança feixes de luz como um farol. Alguns pulsares giram centenas de vezes por segundo.",
    "atributos": {
-    "vida": 1000,
-    "ataque": 92,
+    "vida": 1035,
+    "ataque": 130,
     "armadura": 44,
     "velocidade": 85
+   },
+   "faixa": {
+    "vida": "1035",
+    "ataque": "130"
    },
    "golpe": {
     "nome": "Feixe Polar",
@@ -1419,10 +1515,14 @@ window.HELIOTAS = {
    "papel": "Chefe",
    "curiosidade": "Estrela de nêutrons com o campo magnético mais forte do Universo: trilhões de vezes o da Terra. Ela puxa metais de longe e solta explosões de raios X.",
    "atributos": {
-    "vida": 1200,
-    "ataque": 94,
+    "vida": 1242,
+    "ataque": 347,
     "armadura": 50,
     "velocidade": 58
+   },
+   "faixa": {
+    "vida": "1242",
+    "ataque": "347"
    },
    "golpe": {
     "nome": "Ruptura Magnética",
@@ -1452,10 +1552,14 @@ window.HELIOTAS = {
    "papel": "Berçário Estelar",
    "curiosidade": "Nebulosas são nuvens gigantes de gás e poeira onde nascem estrelas. Algumas têm muitos anos-luz de largura.",
    "atributos": {
-    "vida": 900,
-    "ataque": 81,
+    "vida": 880,
+    "ataque": 206,
     "armadura": 40,
     "velocidade": 48
+   },
+   "faixa": {
+    "vida": "880",
+    "ataque": "206"
    },
    "golpe": {
     "nome": "Descarga Nebular",
@@ -1484,10 +1588,14 @@ window.HELIOTAS = {
    "papel": "Chefe final",
    "curiosidade": "Região cujo horizonte de eventos não permite que a luz escape para o exterior. Sua personalidade no jogo é fictícia.",
    "atributos": {
-    "vida": 1650,
-    "ataque": 115,
+    "vida": 949,
+    "ataque": 114,
     "armadura": 60,
     "velocidade": 50
+   },
+   "faixa": {
+    "vida": "949",
+    "ataque": "114"
    },
    "golpe": {
     "nome": "Atração",

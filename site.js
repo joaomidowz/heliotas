@@ -75,8 +75,8 @@
   // ---------------------------------------------------------------- blocos de texto fixos da viagem
   const ATOS = {
     mercurio: ['ATO I · RUPTURA', 'Primeiro ajudamos. Depois perguntamos.'],
-    ceres: ['ATO II · TRAVESSIA', 'Um protetor também sabe aceitar uma mão estendida.'],
-    netuno: ['ATO III · FRONTEIRA', 'Não viemos exigir lealdade. Viemos pedir ajuda para trazer a Terra para casa.'],
+    ceres: ['ATO II · TRAVESSIA', 'Júpiter, você não precisa segurar tudo sozinho.'],
+    netuno: ['ATO III · FRONTEIRA', 'Netuno, a gente não veio brigar. Viemos buscar a Terra.'],
   };
   const ROTA_EXTRA = { lua: 'A Lua acompanha a Terra, a 384 mil km dela.' };
   const TIPO = { Ataque: 'k-atk', Apoio: 'k-apo', Ultimate: 'k-ult', Passiva: 'k-pas' };
@@ -139,7 +139,7 @@
   const barras = (x, max) => ATRIB.map(([k, nome, cor]) => `
     <div class="st"><span class="st-l">${nome}</span>
       <span class="st-t"><span class="st-f ${cor}" style="--v:${Math.round(x.atributos[k] / max[k] * 100)}%"></span></span>
-      <span class="st-n">${x.atributos[k]}</span></div>`).join('');
+      <span class="st-n">${(x.faixa && x.faixa[k]) || x.atributos[k]}</span></div>`).join('');
 
   function rumo(eyebrow, num, texto, citacao) {
     const r = document.createElement('section');
@@ -209,7 +209,7 @@
             <p class="alerta rise">${final ? '⚠ CHEFE FINAL' : '⚠ ALERTA · CHEFE'}</p>
             <p class="eyebrow rise" style="--i:1">${onde}</p>
             <h2 class="rise" style="--i:1">${esc(v.nome)}</h2>
-            ${final ? `<p class="quote rise" style="--i:2">“ENCONTREI UM MUNDO QUE AINDA PULSA.”</p>` : ''}
+            ${final ? `<p class="quote rise" style="--i:2">“Um planeta azul, com oceanos e vida. Exatamente o que faltava ao meu sistema.”</p>` : ''}
             <div class="panel rise" style="--i:2"><p class="label">CURIOSIDADE</p><p class="body">${esc(v.curiosidade)}</p></div>
             <div class="panel enemy rise" style="--i:3">
               <p class="label">GOLPE · ${esc(v.golpe.nome.toUpperCase())}</p>
@@ -241,7 +241,7 @@
   // ---------------------------------------------------------------- spoilers: aviso, Ato IV e arquivo
   const spoilers = $('spoilers');
   spoilers.append(rumo('ATO IV · ALÉM DO SISTEMA', '', 'Doze Guardiões atravessam a última fronteira, além da Nuvem de Oort.',
-    'Venha conosco, sem correntes. Essa escolha ainda existe.'));
+    'Marte, cuide das Âncoras. Júpiter, proteja os outros. Eu vou buscar a Terra.'));
   for (const v of chefesEm('alem')) spoilers.append(chefe(v, nChefe++, false));
   spoilers.append(chefe(D.viloes.find(v => v.categoria === 'Chefe final'), nChefe++, true));
   spoilers.append($('arquivo'));
