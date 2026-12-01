@@ -690,13 +690,13 @@ window.HELIOTAS = {
    "curiosidade": "Variante fictícia; o objeto no espaço é um meteoroide, e um fragmento que chega ao solo é um meteorito.",
    "atributos": {
     "vida": 232,
-    "ataque": 49,
+    "ataque": 54,
     "armadura": 18,
     "velocidade": 70
    },
    "faixa": {
     "vida": "131–232",
-    "ataque": "27–49"
+    "ataque": "27–54"
    },
    "golpe": {
     "nome": "Impacto Meteórico",
@@ -708,6 +708,7 @@ window.HELIOTAS = {
     2,
     3,
     4,
+    5,
     6,
     7,
     12
@@ -727,14 +728,14 @@ window.HELIOTAS = {
    "papel": "Ataque duplo",
    "curiosidade": "Pedrinhas espaciais, do tamanho de um grão de areia até uma bolinha de gude. Viajam tão rápido que até um grão faz estrago.",
    "atributos": {
-    "vida": 144,
-    "ataque": 40,
+    "vida": 169,
+    "ataque": 51,
     "armadura": 14,
     "velocidade": 84
    },
    "faixa": {
-    "vida": "110–144",
-    "ataque": "25–40"
+    "vida": "110–169",
+    "ataque": "25–51"
    },
    "golpe": {
     "nome": "Impacto Binário",
@@ -746,7 +747,8 @@ window.HELIOTAS = {
     2,
     3,
     4,
-    5
+    5,
+    7
    ],
    "corpo": "terra",
    "fase": "Chuva de Meteoros",
@@ -842,8 +844,8 @@ window.HELIOTAS = {
     "velocidade": 64
    },
    "faixa": {
-    "vida": "211–316",
-    "ataque": "48–60"
+    "vida": "164–316",
+    "ataque": "46–60"
    },
    "golpe": {
     "nome": "Estilhaço Mineral",
@@ -873,13 +875,13 @@ window.HELIOTAS = {
    "curiosidade": "Sondas são naves sem tripulação. Algumas, como as Voyager, já saíram do Sistema Solar e continuam viajando.",
    "atributos": {
     "vida": 260,
-    "ataque": 53,
+    "ataque": 56,
     "armadura": 24,
     "velocidade": 58
    },
    "faixa": {
-    "vida": "208–260",
-    "ataque": "50–53"
+    "vida": "177–260",
+    "ataque": "50–56"
    },
    "golpe": {
     "nome": "Descarga Telemétrica",
@@ -908,13 +910,13 @@ window.HELIOTAS = {
    "curiosidade": "Longe do Sol, a água vira gelo duro como pedra. Os anéis de Saturno são quase todos pedaços de gelo.",
    "atributos": {
     "vida": 215,
-    "ataque": 54,
+    "ataque": 57,
     "armadura": 24,
     "velocidade": 60
    },
    "faixa": {
     "vida": "150–215",
-    "ataque": "51–54"
+    "ataque": "51–57"
    },
    "golpe": {
     "nome": "Estilhaço Criogênico",
@@ -1020,13 +1022,13 @@ window.HELIOTAS = {
    "curiosidade": "O centro de alguns planetas e asteroides é de ferro e níquel. O asteroide Psique pode ser um núcleo metálico exposto.",
    "atributos": {
     "vida": 419,
-    "ataque": 48,
+    "ataque": 53,
     "armadura": 55,
     "velocidade": 30
    },
    "faixa": {
-    "vida": "364–419",
-    "ataque": "48"
+    "vida": "237–419",
+    "ataque": "48–53"
    },
    "golpe": {
     "nome": "Impacto Siderítico",
@@ -1035,7 +1037,10 @@ window.HELIOTAS = {
    },
    "capitulos": [
     6,
-    7
+    7,
+    10,
+    12,
+    13
    ],
    "corpo": "ceres",
    "fase": "Cinturão Inquieto",
@@ -1060,7 +1065,7 @@ window.HELIOTAS = {
     "velocidade": 35
    },
    "faixa": {
-    "vida": "351–474",
+    "vida": "228–474",
     "ataque": "48–53"
    },
    "golpe": {
@@ -1073,7 +1078,8 @@ window.HELIOTAS = {
     7,
     8,
     9,
-    11
+    11,
+    13
    ],
    "corpo": "ceres",
    "fase": "Ferro-Velho Orbital",
@@ -1097,7 +1103,7 @@ window.HELIOTAS = {
     "velocidade": 46
    },
    "faixa": {
-    "vida": "303–334",
+    "vida": "223–334",
     "ataque": "55–61"
    },
    "golpe": {
@@ -1108,7 +1114,10 @@ window.HELIOTAS = {
    "capitulos": [
     7,
     8,
-    11
+    9,
+    10,
+    11,
+    12
    ],
    "corpo": "jupiter",
    "fase": "Luas Galileanas",
@@ -1132,7 +1141,7 @@ window.HELIOTAS = {
     "velocidade": 36
    },
    "faixa": {
-    "vida": "312–410",
+    "vida": "254–410",
     "ataque": "53–56"
    },
    "golpe": {
@@ -1185,7 +1194,7 @@ window.HELIOTAS = {
     "Ataca 1 Guardião por turno com Impacto Gravitacional. Quando alguém está abaixo de 55% da Vida, tem 65% de chance de mirar o mais ferido; obedece à Provocação.",
     "Abaixo de 32% da Vida, 45% de chance de usar **Defesa** (Escudo de 12% da Vida máxima por 2 turnos); nunca duas vezes seguidas.",
     "A partir do 2º turno, 25% de chance de anunciar **Onda de Maré**, golpe em área (110% do Ataque em todos os Guardiões, sem crítico); bate no turno seguinte. Só um inimigo por vez prepara golpe em área.",
-    "**Enquanto uma Âncora Gravitacional do começo da batalha estiver viva, o Buraco Negro não perde Vida nem recebe efeitos negativos.** É o objetivo da batalha final: derrubar as 2 Âncoras primeiro.",
+    "**Enquanto uma Âncora Gravitacional do começo da batalha estiver viva, o Buraco Negro não perde Vida nem recebe efeitos negativos.** É o objetivo da batalha final: derrubar as 4 Âncoras primeiro.",
     "O Horizonte de Eventos do Buraco Negro cura 20% da Vida máxima de cada Âncora Gravitacional viva a cada 3 rodadas; sem nenhuma viva, recria uma, que só tira 30% do dano direto do chefe.",
     "Resiste à eliminação instantânea da Erupção Solar."
    ]
